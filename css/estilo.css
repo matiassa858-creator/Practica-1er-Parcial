@@ -1,0 +1,287 @@
+
+body{
+    background-color: black;
+}
+*{
+    padding: 5px;
+}
+.padre{
+    background-color: #7F7F7F;
+    border-radius: 18px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 6fr 2fr;
+    grid-template-rows: 0.1fr 0.01fr 2fr 0.1fr;
+    grid-template-areas: "Titulo Titulo"
+                         "men men"
+                         "contenido anuncio"
+                         "footer footer";
+}
+.Titulo{
+    background-color: #99D9EA;
+    border-radius: 18px 18px 0 0;
+    grid-area: Titulo;
+}
+.Menu{
+    background-color: #A4A7C7;
+    grid-area: men;
+}
+.Contenido{
+    background-color: #22B14C;
+    grid-area: contenido;
+}
+.Anuncios{
+    background-color: #C8BFE7;
+    grid-area: anuncio;
+}
+.footer{
+    background-color: #99D9EA;
+    border-radius: 0 0 18px 18px;
+    grid-area: footer;
+}
+h1{
+    text-align: center;
+}
+td{
+    padding: 15px;
+}
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+a:hover {
+   background-color: lightgray;
+    color: black;
+    border-radius: 10px;
+}
+@media screen and (width<1000px) {
+    
+body{
+    background-color: black;
+}
+*{
+    padding: 5px;
+}
+.padre{
+    background-color: #7F7F7F;
+    border-radius: 18px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 4fr 2fr;
+    grid-template-rows: 0.1fr 0.01fr 1fr 0.1fr;
+    grid-template-areas: "Titulo Titulo"
+                         "men men"
+                         "contenido anuncio"
+                         "footer footer";
+}
+img{
+    width: 150px;
+}
+p{
+    font-size: 15px;
+}
+li{
+    font-size: 15px;
+}
+h3{
+    font-size: 20px;
+}
+.Titulo{
+    background-color: #99D9EA;
+    border-radius: 18px 18px 0 0;
+    grid-area: Titulo;
+}
+.Menu{
+    background-color: #A4A7C7;
+    grid-area: men;
+}
+.Contenido{
+    background-color: #22B14C;
+    grid-area: contenido;
+}
+.Anuncios{
+    background-color: #C8BFE7;
+    grid-area: anuncio;
+}
+.footer{
+    background-color: #99D9EA;
+    border-radius: 0 0 18px 18px;
+    grid-area: footer;
+}
+h1{
+    text-align: center;
+}
+td{
+    padding: 15px;
+}
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+a:hover {
+   background-color: lightgray;
+    color: black;
+    border-radius: 10px;
+}
+
+    
+}
+@media screen and (width<500px) {
+    
+body{
+    background-color: black;
+}
+*{
+    padding: 5px;
+}
+.padre{
+    background-color: #7F7F7F;
+    border-radius: 18px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 5fr;
+    grid-template-rows: 0.1fr 0.01fr 1fr 0.1fr;
+    grid-template-areas: "Titulo "
+                         "men"
+                         "contenido"
+                         "anuncio"
+                         "footer";
+}
+img{
+    width: 70px;
+}
+p{
+    font-size: 10px;
+}
+li{
+    font-size: 10px;
+}
+h3{
+    font-size: 15px;
+}
+.Titulo{
+    background-color: #99D9EA;
+    border-radius: 18px 18px 0 0;
+    grid-area: Titulo;
+}
+.Menu{
+    background-color: #A4A7C7;
+    grid-area: men;
+}
+.Contenido{
+    background-color: #22B14C;
+    grid-area: contenido;
+}
+.Anuncios{
+    background-color: #C8BFE7;
+    grid-area: anuncio;
+}
+.footer{
+    background-color: #99D9EA;
+    border-radius: 0 0 18px 18px;
+    grid-area: footer;
+}
+h1{
+    text-align: center;
+    font-size: 20px;
+}
+td{
+    padding: 15px;
+}
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 10px;
+}
+a:hover {
+   background-color: lightgray;
+    color: black;
+    border-radius: 10px;
+}
+
+    
+}
+@media screen and (width<400px) {
+    
+body{
+    background-color: black;
+}
+*{
+    padding: 5px;
+}
+.padre{
+    background-color: #7F7F7F;
+    border-radius: 18px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: 3.5fr;
+    grid-template-rows: 0.1fr 0.01fr 1fr 0.1fr;
+    grid-template-areas: "Titulo "
+                         "men"
+                         "contenido"
+                         "anuncio"
+                         "footer";
+}
+input{
+    width: 150px;
+    height: 5px;
+}
+button{
+    height: 25px;
+}
+img{
+    width: 50px;
+}
+p{
+    font-size: 8px;
+}
+li{
+    font-size: 8px;
+}
+h3{
+    font-size: 12px;
+}
+.Titulo{
+    background-color: #99D9EA;
+    border-radius: 18px 18px 0 0;
+    grid-area: Titulo;
+}
+.Menu{
+    background-color: #A4A7C7;
+    grid-area: men;
+}
+.Contenido{
+    background-color: #22B14C;
+    grid-area: contenido;
+}
+.Anuncios{
+    background-color: #C8BFE7;
+    grid-area: anuncio;
+}
+.footer{
+    background-color: #99D9EA;
+    border-radius: 0 0 18px 18px;
+    grid-area: footer;
+}
+h1{
+    text-align: center;
+    font-size: 17px;
+}
+td{
+    padding: 15px;
+}
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 8px;
+}
+a:hover {
+   background-color: lightgray;
+    color: black;
+    border-radius: 10px;
+}
+
+    
+}
